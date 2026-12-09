@@ -21,6 +21,15 @@ let ship = {
     height : shipHeight
 }
 
+let shipImg;
+let shipVelocityX = tileSize;
+
+let alienArray = [];
+let alienWidth = tileSize*2;
+letalienHeight = tileSize;
+let alienX = tileSize;
+
+
 window.onload = function() {
     board = document.getElementById("board");
     board.width = boardWidth;
@@ -28,9 +37,28 @@ window.onload = function() {
     context = board.getContext("2d"); // this is will be used for drawing 0on the board
     //load images
     shipImg = new Image();
-    shipImg.src = "./assets/ship.png";
+    shipImg.src = "./assets/space.png";
     shipImg.onload = function() {
         context.drawImage(shipImg, ship.x, ship.y, ship.width, ship.height);
     }
 
+    requestAnimationFrame(update);
+    document.addEventListener("keydown", moveShip);
+}
+
+function update() {
+    requestAnimationFrame(update);
+
+    context.clearRect(0, 0, board.width, board.height)
+
+    context.drawImage(shipImg, ship.x, ship.y, ship.width, ship.height);
+}
+
+function moveShip(e) {
+    if(e.code == "ArrowLeft" && ship.x - shipVelocityX >= 0) {
+        ship.x -= shipVelocityX;
+    }
+    else if (e.code == "ArrowRight" && ship.x + shipVelocityX + ship.width <= board.width) {
+        ship.x += shipVelocityX;
+    } 
 }
