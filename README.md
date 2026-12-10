@@ -9,7 +9,7 @@ Made by **SANZUNO**
 
 You control the ships and kill the invaders.One wrong step and it's game over. 
 
-The game is built in **Vscode** with **HTMLJAVASCRIPT**. The goal is simple: Win.
+The game is built in **Vscode** with **HTML,JAVASCRIPT**. The goal is simple: Win.
 
 ## Controls
 
@@ -19,6 +19,8 @@ The game is built in **Vscode** with **HTMLJAVASCRIPT**. The goal is simple: Win
 | Fire | Space |
 
 ## Screenshots
+
+<img width="1909" height="897" alt="{ABD79F9A-D03A-4C52-AC46-8889B93349B0}" src="https://github.com/user-attachments/assets/930a3288-b61b-4de7-9a31-b7dc7d0a1d80" />
 
 ### Dependencies
 * A desktop OS (Windows 10+, macOS, or Linux)
