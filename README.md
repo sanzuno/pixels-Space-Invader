@@ -26,3 +26,45 @@ The game is built in **Vscode** with **HTML,JAVASCRIPT**. The goal is simple: Wi
 ### Dependencies
 * A desktop OS (Windows 10+, macOS, or Linux)
 * A keyboard
+
+
+
+
+
+## Puzzle game 
+its just a simple website made on the avengers endgame's puxzzle
+my best is 72 
+this is only for tickets by YSWS
+
+---
+
+## Features
+- random swap
+- easy
+- swap count
+- Clean and simple layout
+
+---
+
+## Built With
+
+- HTML
+- CSS
+- JS
+
+---
+
+## How to Run
+
+Visit the live website:
+
+---
+
+## AI Usage
+none
+
+---
+
+## Screenshot
+
+
